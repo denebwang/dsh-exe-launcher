@@ -1,0 +1,26 @@
+{
+  "name": "@denebwang/dsh-exe-launcher",
+  "version": "1.0.0",
+  "description": "Open .exe files from DeepSeek Harness chat and the file tree with Windows instead of previewing them.",
+  "repository": "github:denebwang/dsh-exe-launcher",
+  "private": true,
+  "type": "module",
+  "engines": { "dsh": "^0.4.0-rc.2" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md"],
+  "scripts": { "test": "node --test test.mjs" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-sidebar-right", "@deepseek-ai/dsh-client-ui-open-in-app"]
+    }
+  }
+}

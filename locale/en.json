@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "EXE launcher",
+    "description": "Click a .exe file in chat or the file tree to run it on local Windows. Only click trusted programs. Chat links without a matching filename ask first. Shift-click to preview; disable to restore normal behavior."
+  }
+}
